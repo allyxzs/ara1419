@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "2026 XA1 (fictional)",
+      "date": "2026-12-24",
+      "distance_km": 238000,
+      "velocity_kms": 12.5,
+      "diameter_m": 45
+    },
+    {
+      "name": "2026 YB7 (fictional)",
+      "date": "2027-01-03",
+      "distance_km": 922560,
+      "velocity_kms": 18.2,
+      "diameter_m": 120
+    },
+    {
+      "name": "2027 AC3 (fictional)",
+      "date": "2027-01-19",
+      "distance_km": 3421160,
+      "velocity_kms": 9.8,
+      "diameter_m": 310
+    },
+    {
+      "name": "2026 ZK2 (fictional)",
+      "date": "2026-12-30",
+      "distance_km": 7111400,
+      "velocity_kms": 22.4,
+      "diameter_m": 18
+    }
+  ]
+}
