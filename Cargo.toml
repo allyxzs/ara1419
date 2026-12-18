@@ -1,0 +1,18 @@
+[package]
+name = "ara1419"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1419 Near-Earth Asteroid Tracker - close approaches in lunar distances, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1419"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1419"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
